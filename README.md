@@ -60,7 +60,7 @@ Example:
 
 ---
 
-# 🧠 Technologies Used
+# Technologies Used
 
 ## Deep Learning
 
@@ -99,18 +99,26 @@ becomes:
 # Features
 
 ✅ Real-time object detection
+
 ✅ Transformer-based detection model
+
 ✅ Wireless smartphone camera integration
+
 ✅ Bounding box visualization
+
 ✅ Confidence score estimation
+
 ✅ Object position detection
+
 ✅ Distance approximation
+
 ✅ Audio-based navigation assistance
+
 ✅ Offline model loading capability
 
 ---
 
-# 📂 Project Workflow
+# Project Workflow
 
 ### 1. Video Acquisition
 
