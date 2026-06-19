@@ -244,5 +244,3 @@ with the goal of creating transparent and accessible AI solutions.
 Built using open-source deep learning frameworks and transformer-based vision models.
 
 ---
-
-This README will look suitable for a **final-year AIML project repository** and also aligns well with your **paper/demo explanation**.
